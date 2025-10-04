@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+/dist
+
+# Environment variables
+.env
+.env.test
+.env.production
+
+# Logs
+/logs
+
+# IDE specific
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS specific
+.DS_Store
+Thumbs.db
